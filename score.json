@@ -1,1 +1,18 @@
-
+{
+  "title": "CapstoneDemo",
+  "groups": 2,
+  "sounds": {
+    "ComputerDropletsStrudel": "audio/ComputerDropletsStrudel.wav",
+    "Cymbal2": "audio/Cymbal2.wav",
+    "Chimes": "audio/Chimes.wav",
+    "Cymbal1": "audio/Cymbal1.wav",
+    "PAD1B": "audio/PAD1B.wav",
+    "PAD1C": "audio/PAD1C.wav",
+    "PAD2A": "audio/PAD2A.wav",
+    "PAD2B": "audio/PAD2B.wav",
+    "PADS2": "audio/PADS2.wav",
+    "Piano": "audio/Piano.wav",
+    "PAD1A": "audio/PAD1A.wav"
+  },
+  "events": []
+}
