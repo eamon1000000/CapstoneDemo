@@ -1,1 +1,83 @@
+{
+  "title": "CapstoneDemo",
+  "theme": "Ambient, spacey jazz: pads drifting through a nebula of echoes",
+  "groups": 6,
+  "sounds": {
+    "ComputerDropletsStrudel": "audio/ComputerDropletsStrudel.wav",
+    "Cymbal2": "audio/Cymbal2.wav",
+    "Chimes": "audio/Chimes.wav",
+    "Cymbal1": "audio/Cymbal1.wav",
+    "PAD1B": "audio/PAD1B.wav",
+    "PAD1C": "audio/PAD1C.wav",
+    "PAD2A": "audio/PAD2A.wav",
+    "PAD2B": "audio/PAD2B.wav",
+    "PADS2": "audio/PADS2.wav",
+    "Piano": "audio/Piano.wav",
+    "PAD1A": "audio/PAD1A.wav"
+  },
+  "effects": {
+    "AB": [
+      { "type": "lowpass", "q": 2, "frequency": { "lfo": { "rate": 0.05, "min": 400, "max": 3500 } } },
+      { "type": "reverb", "decay": 10, "preDelay": 0.03, "mix": 0.45 }
+    ],
+    "CD": [
+      { "type": "delay", "time": 0.5, "feedback": 0.35, "mix": 0.25 },
+      { "type": "reverb", "decay": 6, "preDelay": 0.02, "mix": 0.35 }
+    ],
+    "EF": [
+      { "type": "highpass", "frequency": 300, "q": 0.7 },
+      { "type": "delay", "time": 0.75, "feedback": 0.55, "mix": 0.35 },
+      { "type": "reverb", "decay": 16, "preDelay": 0.05, "mix": 0.5 }
+    ]
+  },
+  "events": [
+    { "at": "0:00", "groups": "AB",     "play": "PAD1A", "fade": 2, "loop": false, "ratio": 1.001 },
+    { "at": "0:00", "groups": "CD",     "play": "PAD2A", "fade": 2, "loop": false, "ratio": 1.001 },
+    { "at": "0:00", "groups": "ABEF",   "play": "Cymbal1", "fade": 0, "loop": false },
+    { "at": "0:10", "groups": "EF",     "play": "PAD1B", "fade": 2, "loop": false, "ratio": 1.001 },
+    { "at": "0:10", "groups": "AC",     "play": "PAD2B", "fade": 2, "loop": false },
+    { "at": "0:10", "groups": "DE",     "play": "ComputerDropletsStrudel", "fade": 10, "ratio": 1.005 },
+    { "at": "0:10", "groups": "ABC",    "play": "Cymbal2", "fade": 2, "loop": false },
+    { "at": "0:20", "groups": "BDF",    "play": "Piano", "fade": 2, "ratio": 1.001 },
+    { "at": "0:20", "groups": "ACE",    "play": "Chimes", "fade": 2, "ratio": 1.003 },
+    { "at": "0:24", "groups": "ACDEF",  "play": "Cymbal1", "fade": 0, "loop": false },
+    { "at": "0:25", "groups": "BDF",    "play": "PAD1C", "fade": 2, "ratio": 1.002 },
 
+    { "at": "0:45", "groups": "EF",     "play": "PAD2A", "fade": 8, "loop": false, "ratio": 1.002 },
+    { "at": "0:50", "spread": 1.0015, "glide": 30 },
+    { "at": "1:00", "groups": "ACE",    "level": 0.5, "fade": 6, "sound": "Chimes" },
+    { "at": "1:00", "groups": "DE",     "level": 0.6, "fade": 6, "sound": "ComputerDropletsStrudel" },
+    { "at": "1:05", "groups": "AB",     "play": "PAD1A", "fade": 6, "loop": false, "ratio": 1.002 },
+    { "at": "1:20", "groups": "DEF",    "play": "Cymbal2", "fade": 6, "loop": false },
+    { "at": "1:35", "groups": "BDF",    "ratio": 1.004, "glide": 20, "sound": "Piano" },
+
+    { "at": "1:40", "groups": "BDF",    "play": "PAD2B", "fade": 4, "loop": false, "ratio": 1.002 },
+    { "at": "1:40", "groups": "ACE",    "play": "PAD1B", "fade": 4, "loop": false, "ratio": 1.002 },
+    { "at": "1:45", "groups": "all",    "play": "Cymbal1", "fade": 0, "loop": false },
+    { "at": "1:50", "spread": 1.003, "glide": 15 },
+
+    { "at": "2:15", "spread": 1, "glide": 30 },
+    { "at": "2:15", "groups": "BDF",    "ratio": 1.001, "glide": 20, "sound": "Piano" },
+    { "at": "2:20", "groups": "DE",     "stop": "ComputerDropletsStrudel", "fade": 15 },
+    { "at": "2:20", "groups": "ACE",    "level": 0.8, "fade": 5, "sound": "Chimes" },
+    { "at": "2:30", "groups": "BDF",    "stop": "Piano", "fade": 20 },
+    { "at": "2:30", "groups": "BDF",    "stop": "PAD1C", "fade": 25 },
+    { "at": "2:40", "groups": "ACE",    "stop": "Chimes", "fade": 15 },
+    { "at": "2:40", "groups": "all",    "play": "Cymbal2", "fade": 3, "loop": false, "fadeOut": 4 },
+    { "at": "2:55", "groups": "all",    "stop": "all", "fade": 5 }
+  ],
+  "effectEvents": [
+    { "at": "0:40", "groups": "AB", "set": "lowpass.frequency.rate", "to": 0.12, "glide": 20 },
+    { "at": "1:10", "groups": "CD", "set": "delay.feedback", "to": 0.7, "glide": 20 },
+    { "at": "1:10", "groups": "CD", "set": "delay.mix", "to": 0.4, "glide": 20 },
+    { "at": "1:30", "groups": "EF", "set": "highpass.frequency", "to": 1200, "glide": 15 },
+    { "at": "1:40", "groups": "all", "set": "reverb.mix", "to": 0.6, "glide": 10 },
+    { "at": "2:05", "groups": "CD", "set": "delay.feedback", "to": 0.85, "glide": 5 },
+    { "at": "2:10", "groups": "AB", "set": "lowpass.frequency.rate", "to": 0.03, "glide": 20 },
+    { "at": "2:15", "groups": "CD", "set": "delay.feedback", "to": 0.3, "glide": 10 },
+    { "at": "2:20", "groups": "EF", "set": "highpass.frequency", "to": 300, "glide": 20 },
+    { "at": "2:45", "groups": "all", "set": "reverb.mix", "to": 0.8, "glide": 10 },
+    { "at": "2:45", "groups": "EF", "set": "delay.feedback", "to": 0.7, "glide": 5 }
+  ],
+  "end": "3:00"
+}
