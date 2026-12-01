@@ -1,11 +1,7 @@
 {
   "title": "CapstoneDemo",
-<<<<<<< HEAD
   "theme": "Ambient, spacey jazz: pads drifting through a nebula of echoes",
   "groups": 6,
-=======
-  "groups": 2,
->>>>>>> 8326535826241fed3a60d99ba2112bd6bc0ae91a
   "sounds": {
     "ComputerDropletsStrudel": "audio/ComputerDropletsStrudel.wav",
     "Cymbal2": "audio/Cymbal2.wav",
@@ -19,7 +15,6 @@
     "Piano": "audio/Piano.wav",
     "PAD1A": "audio/PAD1A.wav"
   },
-<<<<<<< HEAD
   "effects": {
     "AB": [
       { "type": "lowpass", "q": 2, "frequency": { "lfo": { "rate": 0.05, "min": 400, "max": 3500 } } },
@@ -86,7 +81,3 @@
   ],
   "end": "3:00"
 }
-=======
-  "events": []
-}
->>>>>>> 8326535826241fed3a60d99ba2112bd6bc0ae91a
